@@ -15,7 +15,6 @@ public class Main {
         }
         else {
             N = in.nextLine();
-            in.nextLine();
             System.out.println("You entered an invalid input: " + N + "\nPlease enter a number [1-12]");
         }
 
